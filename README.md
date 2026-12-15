@@ -1,7 +1,16 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="HASHHUNTER — Local hash auditing and verification" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## Local audit workbench
+
+| Scope | Boundary |
+| --- | --- |
+| Hash analysis | Authorized samples only |
+| Environment | Local workspace |
+| Output | Verification and audit documentation |
+
+The visual is a fictional digest display, not a live audit or recovered credential.
+
 <!-- cinematic-vfx-2026:end -->
 
 
